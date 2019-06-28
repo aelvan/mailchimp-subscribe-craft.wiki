@@ -1,1 +1,1 @@
-Welcome to the mailchimp-subscribe-craft wiki!
+Nothing to see here!
